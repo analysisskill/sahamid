@@ -37,7 +37,7 @@
 
   .st-hero-text {
     h1 {
-      font-size: 120px;
+      font-size: 100px;
       margin-bottom: 24px;
       font-weight: 900;
       color: $base-color3;
@@ -52,7 +52,7 @@
     }
 
     h3 {
-      font-size: 30px;
+      font-size: 60px;
       margin-top: -6px;
       margin-bottom: 10px;
       font-weight: 300;
@@ -200,7 +200,8 @@ canvas {
 /* ANIMATIONS */
 
 .x1 {
-  animation: animateBubble 25s linear infinite,
+  animation:
+    animateBubble 25s linear infinite,
     sideWays 2s ease-in-out infinite alternate;
   left: -5%;
   top: 5%;
@@ -208,7 +209,8 @@ canvas {
 }
 
 .x2 {
-  animation: animateBubble 20s linear infinite,
+  animation:
+    animateBubble 20s linear infinite,
     sideWays 4s ease-in-out infinite alternate;
   left: 5%;
   top: 80%;
@@ -216,7 +218,8 @@ canvas {
 }
 
 .x3 {
-  animation: animateBubble 28s linear infinite,
+  animation:
+    animateBubble 28s linear infinite,
     sideWays 2s ease-in-out infinite alternate;
   left: 10%;
   top: 40%;
@@ -224,7 +227,8 @@ canvas {
 }
 
 .x4 {
-  animation: animateBubble 22s linear infinite,
+  animation:
+    animateBubble 22s linear infinite,
     sideWays 3s ease-in-out infinite alternate;
   left: 20%;
   top: 0;
@@ -232,7 +236,8 @@ canvas {
 }
 
 .x5 {
-  animation: animateBubble 29s linear infinite,
+  animation:
+    animateBubble 29s linear infinite,
     sideWays 4s ease-in-out infinite alternate;
   left: 30%;
   top: 50%;
@@ -240,7 +245,8 @@ canvas {
 }
 
 .x6 {
-  animation: animateBubble 21s linear infinite,
+  animation:
+    animateBubble 21s linear infinite,
     sideWays 2s ease-in-out infinite alternate;
   left: 50%;
   top: 0;
@@ -248,7 +254,8 @@ canvas {
 }
 
 .x7 {
-  animation: animateBubble 20s linear infinite,
+  animation:
+    animateBubble 20s linear infinite,
     sideWays 2s ease-in-out infinite alternate;
   left: 65%;
   top: 70%;
@@ -256,7 +263,8 @@ canvas {
 }
 
 .x8 {
-  animation: animateBubble 22s linear infinite,
+  animation:
+    animateBubble 22s linear infinite,
     sideWays 3s ease-in-out infinite alternate;
   left: 80%;
   top: 10%;
@@ -264,7 +272,8 @@ canvas {
 }
 
 .x9 {
-  animation: animateBubble 29s linear infinite,
+  animation:
+    animateBubble 29s linear infinite,
     sideWays 4s ease-in-out infinite alternate;
   left: 90%;
   top: 50%;
@@ -272,7 +281,8 @@ canvas {
 }
 
 .x10 {
-  animation: animateBubble 26s linear infinite,
+  animation:
+    animateBubble 26s linear infinite,
     sideWays 2s ease-in-out infinite alternate;
   left: 80%;
   top: 80%;
@@ -283,7 +293,8 @@ canvas {
 
 .bubble {
   border-radius: 50%;
-  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.2),
+  box-shadow:
+    0 20px 30px rgba(0, 0, 0, 0.2),
     inset 0px 10px 30px 5px rgba(255, 255, 255, 1);
   height: 200px;
   position: absolute;

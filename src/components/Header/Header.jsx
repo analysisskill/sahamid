@@ -38,7 +38,7 @@ const Header = () => {
           <div className="st-main-header-in">
             <div className="st-main-header-left">
               <Link className="st-site-branding" to="/" id="hero">
-                <img src="/images/zalamliton.png" alt="zahangiralamliton" />
+                <img src="/images/syedabdulhamid.png" alt="syedabdulhamid" />
               </Link>
             </div>
             <div className="st-main-header-right">

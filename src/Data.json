@@ -3,11 +3,11 @@
     "homeOneHero": {
       "bgImgLink": "/images/background/hero-bg.jpg",
       "imgLink": "/images/marketerarifImages/marketerarifHossain.jpg",
-      "title": "Zahangir<br />  Alam  ",
+      "title": "Syed Abdul<br />  Hamid  ",
       "subTitle": "Hello, I’m",
-      "designation": "Google ads expert,Tracking Specialist",
+      "designation": "Web Analytics|CRO|GA4|GTM",
       "fiverr": "https://www.fiverr.com/tracking_by_gtm",
-      "upwork": "https://www.upwork.com/freelancers/~01ddab9c58238186a0"
+      "upwork": "https://www.upwork.com/freelancers/~012d80876040ca25f7"
     },
 
     "homeTwoHero": {
@@ -25,14 +25,14 @@
     "homeFourHero": {
       "imgAuthor": "/images/section/hero-img.jpg",
       "bgImgLink": "/images/background/hero-bg-2.jpg",
-      "title": "Hi, I am <span>Jhon Doe</span>",
+      "title": "Hi, I am <span>Hamid </span>",
       "text": "I am a frontend web developer. I can provide clean code and pixel perfect design. <br>I also make website more & more interactive with web animations."
     }
   },
   "aboutData": {
     "imgLink": "/images/marketerarifImages/marketerarif.jpg",
-    "cvPdf": "/images/mdzahangiralamliton.pdf",
-    "title": "Hi There! I'm Md Zahangir Alam",
+    "cvPdf": "/images/SyedAbdulHamid.pdf",
+    "title": "Hi There! I'm Syed Abdul Hamid",
     "subtitle": "Web analyst expert",
     "text": "I am a dedicated digital marketing professional with a passion for harnessing data to drive online success. Specializing in Google Ads, Google Analytics 4 (GA4), Google Tag Manager (GTM), and Meta Pixel, I empower businesses to optimize their digital strategies and achieve measurable growth.",
     "details": [
@@ -401,42 +401,42 @@
     "informations": [
       {
         "imgLink": "./images/blog/blog1.jpg",
-        "designation": "Md Zahangir Alam Liton",
+        "designation": "Syed Abdul Hamid",
         "date": "07-03-2023",
         "title": "latest trends in Graphic design according to you?",
         "href": "/blog/blog-details"
       },
       {
         "imgLink": "./images/blog/blog2.jpg",
-        "designation": "Md Zahangir Alam Liton",
+        "designation": "Syed Abdul Hamid",
         "date": "07-03-2023",
         "title": "What are the latest trends in Graphic design according to you?",
         "href": "/blog/blog-details"
       },
       {
         "imgLink": "./images/blog/blog3.jpg",
-        "designation": "Md Zahangir Alam Liton",
+        "designation": "Syed Abdul Hamid",
         "date": "07-03-2023",
         "title": "Trends in Graphic design according to you?",
         "href": "/blog/blog-details"
       },
       {
         "imgLink": "./images/blog/blog1.jpg",
-        "designation": "Md Zahangir Alam Liton",
+        "designation": "Syed Abdul Hamid",
         "date": "07-03-2023",
         "title": "What are the latest trends in Graphic design according to you?",
         "href": "/blog/blog-details"
       },
       {
         "imgLink": "./images/blog/blog2.jpg",
-        "designation": "Md Zahangir Alam Liton",
+        "designation": "Syed Abdul Hamid",
         "date": "07-03-2023",
         "title": "The latest trends in Graphic design according to you?",
         "href": "/blog/blog-details"
       },
       {
         "imgLink": "./images/blog/blog3.jpg",
-        "designation": "Md Zahangir Alam Liton",
+        "designation": "Syed Abdul Hamid",
         "date": "07-03-2023",
         "title": "What are the latest trends in Graphic design according to you?",
         "href": "/blog/blog-details"
@@ -577,7 +577,7 @@
     {
       "icon": "youtube",
       "title": "YouTube",
-      "link": "https://youtube.com/@marketerarifhossain"
+      "link": "https://youtube.com/@trackingbygtm"
     },
     {
       "icon": "linkedin",
